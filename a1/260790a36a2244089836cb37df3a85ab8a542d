@@ -1,0 +1,14 @@
+directory/lookhere/.claude-plugin/plugin.json
+  h_b233903db42c6c 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a1260790a36a2244089836cb37df3a85ab8a542d",
+  "prompts": {},
+  "humans": {
+    "h_b233903db42c6c": {
+      "author": "Jan Drabek <drabek.honza@gmail.com>"
+    }
+  }
+}
