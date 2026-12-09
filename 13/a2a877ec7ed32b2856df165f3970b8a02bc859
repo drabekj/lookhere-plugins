@@ -1,0 +1,27 @@
+directory/lookhere/LICENSE
+  s_aaf0cdd464fdee::t_977c1d720ef12e 1-21
+directory/lookhere/.claude-plugin/plugin.json
+  s_aaf0cdd464fdee::t_977c1d720ef12e 1-31
+directory/lookhere/README.md
+  s_aaf0cdd464fdee::t_977c1d720ef12e 1-9
+directory/lookhere/skills/lookhere-repro/SKILL.md
+  s_aaf0cdd464fdee::t_977c1d720ef12e 1-109
+directory/lookhere/skills/lookhere-read/SKILL.md
+  s_aaf0cdd464fdee::t_977c1d720ef12e 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "13a2a877ec7ed32b2856df165f3970b8a02bc859",
+  "prompts": {},
+  "sessions": {
+    "s_aaf0cdd464fdee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6b95fe3f-bcbb-41ab-b4a4-ac16953c5ac1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jan Drabek <drabek.honza@gmail.com>"
+    }
+  }
+}
