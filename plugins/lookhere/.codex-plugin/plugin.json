@@ -38,7 +38,13 @@
       "Use LookHere to check if this bug still happens."
     ],
     "brandColor": "#1F4FE0",
-    "composerIcon": "./assets/logo.svg",
-    "logo": "./assets/logo.svg"
+    "composerIcon": "./assets/composer-icon.png",
+    "logo": "./assets/logo.png",
+    "supportURL": "https://lookhere.dev/support",
+    "privacyPolicyURL": "https://lookhere.dev/privacy",
+    "termsOfServiceURL": "https://lookhere.dev/terms",
+    "brandColorDark": "#6E9BFF",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logoDark": "./assets/logo-dark.png"
   }
 }

@@ -9,7 +9,16 @@
   },
   "homepage": "https://lookhere.dev",
   "license": "MIT",
-  "keywords": ["bug-repro", "bug-report", "recording", "browser", "playwright", "console", "network", "qa"],
+  "keywords": [
+    "bug-repro",
+    "bug-report",
+    "recording",
+    "browser",
+    "playwright",
+    "console",
+    "network",
+    "qa"
+  ],
   "extensions": {
     "com.openai": {
       "requires_local_executor": true,
@@ -19,7 +28,11 @@
         "longDescription": "LookHere turns a browser bug repro into evidence an engineer or an agent can act on. The agent drives Chrome, marks each step with expected and actual, points at the bug, adds a voiceover, and exports one offline .lookhere.html file with the video, console, network and actions. The same plugin reads a .lookhere.html file someone sends, so the agent can find the failing step, the first error and the failed request, then fix the bug.",
         "developerName": "LookHere",
         "category": "Developer Tools",
-        "capabilities": ["Interactive", "Read", "Write"],
+        "capabilities": [
+          "Interactive",
+          "Read",
+          "Write"
+        ],
         "websiteURL": "https://lookhere.dev",
         "defaultPrompt": [
           "Use LookHere to reproduce this bug and record it.",
@@ -27,8 +40,14 @@
           "Use LookHere to check if this bug still happens."
         ],
         "brandColor": "#1F4FE0",
-        "composerIcon": "./assets/logo.svg",
-        "logo": "./assets/logo.svg"
+        "composerIcon": "./assets/composer-icon.png",
+        "logo": "./assets/logo.png",
+        "supportURL": "https://lookhere.dev/support",
+        "privacyPolicyURL": "https://lookhere.dev/privacy",
+        "termsOfServiceURL": "https://lookhere.dev/terms",
+        "brandColorDark": "#6E9BFF",
+        "composerIconDark": "./assets/composer-icon-dark.png",
+        "logoDark": "./assets/logo-dark.png"
       }
     }
   }
