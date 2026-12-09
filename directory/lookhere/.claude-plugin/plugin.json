@@ -1,0 +1,31 @@
+{
+  "name": "lookhere",
+  "version": "0.1.0",
+  "description": "Bug-repro recorder for AI agents. Your coding agent records the bug: video, steps, voiceover, console and network, in one recording. Engineers and their agents read it with the CLI or MCP, or open it by share link.",
+  "author": {
+    "name": "LookHere",
+    "email": "hello@lookhere.dev",
+    "url": "https://lookhere.dev"
+  },
+  "homepage": "https://lookhere.dev/docs/",
+  "repository": "https://github.com/drabekj/lookhere-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://lookhere.dev/privacy",
+  "keywords": [
+    "bug-repro",
+    "bug-report",
+    "recording",
+    "browser",
+    "playwright",
+    "console",
+    "network",
+    "qa",
+    "mcp"
+  ],
+  "mcpServers": {
+    "lookhere": {
+      "type": "http",
+      "url": "https://api.lookhere.dev/mcp"
+    }
+  }
+}
