@@ -1,0 +1,4 @@
+interface:
+  display_name: "LookHere Read"
+  short_description: "Read a .lookhere.html repro and find the cause of the bug"
+  default_prompt: "Use LookHere to read this .lookhere.html file and fix the bug it shows."

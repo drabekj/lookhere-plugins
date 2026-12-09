@@ -1,0 +1,15 @@
+# Smithery listing: local stdio server from the npm package @lookhere/cli.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      lookhereHome:
+        type: string
+        description: Data folder for recordings (default ~/.lookhere)
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "-p", "@lookhere/cli", "lookhere", "mcp"],
+      env: config.lookhereHome ? { LOOKHERE_HOME: config.lookhereHome } : {}
+    })

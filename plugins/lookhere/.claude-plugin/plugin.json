@@ -1,0 +1,15 @@
+{
+  "name": "lookhere",
+  "version": "0.1.0",
+  "description": "Record browser bug repros (video, steps with expected/actual, notes, voiceover, console, network) and read repros other people send. Skills plus the lookhere MCP server.",
+  "author": { "name": "LookHere", "url": "https://lookhere.dev" },
+  "homepage": "https://lookhere.dev/docs/",
+  "license": "MIT",
+  "keywords": ["bug-repro", "bug-report", "recording", "browser", "playwright", "console", "network", "qa", "mcp"],
+  "mcpServers": {
+    "lookhere": {
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/lookhere-mcp"]
+    }
+  }
+}

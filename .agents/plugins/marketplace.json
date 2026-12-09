@@ -1,0 +1,20 @@
+{
+  "name": "lookhere",
+  "interface": {
+    "displayName": "LookHere"
+  },
+  "plugins": [
+    {
+      "name": "lookhere",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lookhere"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

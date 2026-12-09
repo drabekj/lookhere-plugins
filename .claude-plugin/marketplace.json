@@ -1,0 +1,14 @@
+{
+  "name": "lookhere",
+  "owner": { "name": "LookHere", "email": "hello@lookhere.dev" },
+  "metadata": { "description": "LookHere: bug-repro recorder for AI agents." },
+  "plugins": [
+    {
+      "name": "lookhere",
+      "source": "./plugins/lookhere",
+      "description": "Record and read browser bug repros: video, steps, console, network. Needs the lookhere CLI.",
+      "category": "development",
+      "homepage": "https://lookhere.dev/docs/"
+    }
+  ]
+}

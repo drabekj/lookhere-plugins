@@ -1,0 +1,19 @@
+#!/bin/sh
+# Start the LookHere MCP server (stdio) for the plugin.
+# Desktop apps often start with a short PATH (no nvm, no npm global bin).
+# Order: $LOOKHERE_BIN, `lookhere` on PATH, common install folders, then an interactive login shell.
+# Nothing here may print to stdout: stdout is the MCP channel.
+run() {
+  # The lookhere bin is `#!/usr/bin/env node`: put its folder (node lives there for nvm/volta/fnm) on PATH.
+  PATH="$(dirname "$1"):$PATH" exec "$1" mcp
+}
+if [ -n "$LOOKHERE_BIN" ]; then run "$LOOKHERE_BIN"; fi
+if command -v lookhere >/dev/null 2>&1; then exec lookhere mcp; fi
+for c in \
+  /opt/homebrew/bin/lookhere /usr/local/bin/lookhere \
+  "$HOME/.npm-global/bin/lookhere" "$HOME/.volta/bin/lookhere" "$HOME/.local/bin/lookhere" \
+  $(ls -d "$HOME"/.nvm/versions/node/*/bin/lookhere 2>/dev/null | sort -rV) \
+  $(ls -d "$HOME"/.local/share/fnm/node-versions/*/installation/bin/lookhere 2>/dev/null | sort -rV); do
+  if [ -x "$c" ]; then run "$c"; fi
+done
+exec "${SHELL:-/bin/zsh}" -ilc 'exec lookhere mcp' 2>/dev/null

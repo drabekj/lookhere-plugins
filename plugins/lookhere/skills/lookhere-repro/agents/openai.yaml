@@ -1,0 +1,4 @@
+interface:
+  display_name: "LookHere Repro"
+  short_description: "Reproduce a browser bug and record it as one .lookhere.html file"
+  default_prompt: "Use LookHere to reproduce this bug and record it."
