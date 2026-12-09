@@ -11,6 +11,7 @@
   "repository": "https://github.com/drabekj/lookhere-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://lookhere.dev/privacy",
+  "icon": ".claude-plugin/icon.png",
   "keywords": [
     "bug-repro",
     "bug-report",
