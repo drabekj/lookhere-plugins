@@ -1,0 +1,21 @@
+plugins/lookhere/.codex-plugin/plugin.json
+  s_244c58c9d4b46f::t_887de9bba7104b 41-48
+plugins/lookhere/plugin.json
+  s_244c58c9d4b46f::t_887de9bba7104b 12-21,31-35,43-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aaa7312905712175372480025fa797e5051df046",
+  "prompts": {},
+  "sessions": {
+    "s_244c58c9d4b46f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa381dd3-0f65-46a7-9683-170d10d0f1e7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jan Drabek <drabek.honza@gmail.com>"
+    }
+  }
+}
