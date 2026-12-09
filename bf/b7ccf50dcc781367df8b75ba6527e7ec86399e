@@ -1,0 +1,19 @@
+directory/lookhere/README.md
+  s_aaf0cdd464fdee::t_c83f8bfe60f861 9-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bfb7ccf50dcc781367df8b75ba6527e7ec86399e",
+  "prompts": {},
+  "sessions": {
+    "s_aaf0cdd464fdee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6b95fe3f-bcbb-41ab-b4a4-ac16953c5ac1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jan Drabek <drabek.honza@gmail.com>"
+    }
+  }
+}
