@@ -7,7 +7,11 @@
     "email": "hello@lookhere.dev",
     "url": "https://lookhere.dev"
   },
-  "homepage": "https://lookhere.dev/docs/",
+  "displayName": "LookHere",
+  "homepage": "https://lookhere.dev",
+  "documentationUrl": "https://lookhere.dev/docs/",
+  "supportUrl": "https://lookhere.dev/support",
+  "termsOfServiceUrl": "https://lookhere.dev/terms",
   "repository": "https://github.com/drabekj/lookhere-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://lookhere.dev/privacy",
